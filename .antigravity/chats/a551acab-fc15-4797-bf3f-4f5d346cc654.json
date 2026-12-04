@@ -28,6 +28,42 @@
       "created_at": "2026-12-04T15:27:03.942Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "17918cb9-0fba-400f-b7fb-d86b56894079",
+      "role": "agent",
+      "content": "What would you like me to create?\n\nYour workspace is currently empty, and your message only says **\"Create\"**. Let me know a few details so I can build the right landing page for you:\n\n1. **What is the landing page for?** (e.g., a product, SaaS app, portfolio, agency, event, etc., plus the brand/project name)\n2. **Key sections or content** you want included (e.g., hero, features, pricing, testimonials, contact/signup form)\n3. **Visual style & colors** (e.g., dark/light mode, minimal, bold, corporate, playful)\n4. **Tech stack preference** (e.g., plain HTML/CSS/JS, React/Vite, Next.js, Tailwind CSS)\n\nOnce you share those details, I'll get started right away.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "83dd689b-abf3-4a0f-84ab-39b092a08c0f",
+      "created_at": "2026-12-04T15:27:22.795Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "8497a6fe-56e4-4246-af77-943b7c30142c",
+      "role": "user",
+      "content": "Create a landing page for AI madical scribe",
+      "status": "cancelled",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-04T15:27:48.944Z",
+      "sender": "ios",
+      "is_cancelled": true
+    },
+    {
+      "id": "809f2a71-3805-4549-8646-69e4ae83331a",
+      "role": "user",
+      "content": "Create a modern, high-converting landing page for an AI Medical Scribe platform inspired by OmniMD. \n\nKey Features & Value Propositions:\nAmbient AI Scribe: Listens, interprets, and drafts structured clinical notes in under 90 seconds.\nAI Clinician & Charting: Populates specialty-specific documentation standards and surfaces relevant patient history.\nEfficiency & Revenue: Unifies EHR, billing, and remote patient monitoring to cut denials and documentation time.\n\nSections to include:\nHero Section: Bold headline emphasizing finishing notes before the next patient, with a clear call-to-action for a personalized demo.\nCore Capabilities: Highlighting ambient scribing, one-click charting, and real-time clinical decision support.\nWorkflow & Security: Emphasizing HIPAA compliance, cloud-based architecture, and patient consent recording.\nSubscription / Demo CTA: Simple form to lock in a 30-minute walkthrough.\n\nVisual Style: Clean, corporate, and trustworthy healthcare aesthetic.\nTech Stack: Next.js with Tailwind CSS.",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-04T15:28:55.858Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
