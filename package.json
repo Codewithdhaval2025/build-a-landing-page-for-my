@@ -16,5 +16,11 @@
   "bugs": {
     "url": "https://github.com/Codewithdhaval2025/build-a-landing-page-for-my/issues"
   },
-  "homepage": "https://github.com/Codewithdhaval2025/build-a-landing-page-for-my#readme"
+  "homepage": "https://github.com/Codewithdhaval2025/build-a-landing-page-for-my#readme",
+  "dependencies": {
+    "lucide-react": "^1.87.0",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
 }
